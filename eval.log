@@ -1,11 +1,11 @@
 Running the following version of UD tools:
-commit 26e6c87a2f518322d15901a351199b6be6569062
+commit b39dc4111bb13658bc0c204b48bb78b492e45d2b
 Author: Dan Zeman <zeman@ufal.mff.cuni.cz>
-Date:   Fri Nov 7 15:39:58 2025 +0100
+Date:   Tue May 5 17:01:41 2026 +0200
 Evaluating the following revision of UD_Hittite-HitTB:
-commit 3602a66cd105dc2e46e11527cc7484e61c30f490
-Merge: 2d9be09 1adfc80
+commit c7a37e73445775faaf3a891dc01884060fce5231
 Author: Dan Zeman <zeman@ufal.mff.cuni.cz>
+Date:   Tue Nov 11 19:43:07 2025 +0100
 CoNLL-U data file regular expression = '(.+)-ud-(train|dev|test)\.conllu'
 Language-treebank code (from CoNLL-U file name) = 'hit_hittb'
 Language code (from CoNLL-U file name) = 'hit'
@@ -25,20 +25,23 @@ Universal relations: 31 out of 37 found in the corpus.
 Universal relations: source of annotation (from README) factor is 1.
 Genres: found 1 out of 18 known.
 /net/work/people/zeman/unidep/tools/validate.py --lang hit --max-err=10 UD_Hittite-HitTB/hit_hittb-ud-test.conllu
-[Line 8 Sent 5.7]: [L3 Warning verbform-fin-without-mood] Finite verb 'ḫu-ú-ni-ik-zi' lacks the 'Mood' feature
-[Line 47 Sent 6.4-1]: [L3 Warning verbform-fin-without-mood] Finite verb 'lu-uk-ke-ez-zi' lacks the 'Mood' feature
-[Line 65 Sent 6.4-2]: [L3 Warning verbform-fin-without-mood] Finite verb 'šar-ni-ik-zi' lacks the 'Mood' feature
-[Line 78 Sent 6.7-1]: [L3 Warning pron-det-without-prontype] The word 'aš' is tagged 'PRON' but it lacks the 'PronType' feature
-[Line 90 Sent 6.7-2]: [L3 Warning verbform-fin-without-mood] Finite verb 'uš-ke-ez-zi' lacks the 'Mood' feature
-[Line 96 Sent 6.7-2]: [L3 Warning verbform-fin-without-mood] Finite verb 'az-zi-ik-ke-ez-zi' lacks the 'Mood' feature
-[Line 233 Sent 7.8]: [L3 Warning obl-should-be-nmod] The parent (node [7] 'me-mi-an') is a nominal (and not a predicate), hence the relation should be 'nmod', not 'obl'.
-[Line 423 Sent 8.7]: [L3 Warning pron-det-without-prontype] The word 'ḫu-u-ma-an-da-an' is tagged 'DET' but it lacks the 'PronType' feature
-[Line 439 Sent 8.8-1]: [L3 Warning verbform-fin-without-mood] Finite verb 'e-eš-ta' lacks the 'Mood' feature
-[Line 451 Sent 8.8-2]: [L3 Warning verbform-fin-without-mood] Finite verb 'pa-a-un' lacks the 'Mood' feature
-...suppressing further errors regarding Warning
-Warnings: 48
-*** PASSED ***
-Validity: 1
+[Line 8 Sent 5.7]: [L3 WARNING verbform-fin-without-mood] Finite verb 'ḫu-ú-ni-ik-zi' lacks the 'Mood' feature
+[Line 47 Sent 6.4-1]: [L3 WARNING verbform-fin-without-mood] Finite verb 'lu-uk-ke-ez-zi' lacks the 'Mood' feature
+[Line 65 Sent 6.4-2]: [L3 WARNING verbform-fin-without-mood] Finite verb 'šar-ni-ik-zi' lacks the 'Mood' feature
+[Line 78 Sent 6.7-1]: [L3 WARNING pron-det-without-prontype] The word 'aš' is tagged 'PRON' but it lacks the 'PronType' feature
+[Line 90 Sent 6.7-2]: [L3 WARNING verbform-fin-without-mood] Finite verb 'uš-ke-ez-zi' lacks the 'Mood' feature
+[Line 96 Sent 6.7-2]: [L3 WARNING verbform-fin-without-mood] Finite verb 'az-zi-ik-ke-ez-zi' lacks the 'Mood' feature
+[Line 233 Sent 7.8]: [L3 SYNTAX obl-should-be-nmod] The parent (node [7] 'me-mi-an') is a nominal (and not a predicate), hence the relation should be 'nmod', not 'obl'.
+[Line 423 Sent 8.7]: [L3 WARNING pron-det-without-prontype] The word 'ḫu-u-ma-an-da-an' is tagged 'DET' but it lacks the 'PronType' feature
+[Line 439 Sent 8.8-1]: [L3 WARNING verbform-fin-without-mood] Finite verb 'e-eš-ta' lacks the 'Mood' feature
+[Line 451 Sent 8.8-2]: [L3 WARNING verbform-fin-without-mood] Finite verb 'pa-a-un' lacks the 'Mood' feature
+[Line 461 Sent 8.8-3]: [L3 WARNING verbform-fin-without-mood] Finite verb 'GUL-aḫ-ḫu-un' lacks the 'Mood' feature
+...suppressing further messages regarding WARNING/MORPHO
+Warnings: 47
+SYNTAX errors: 1
+*** FAILED *** with 1 errors
+Exit code: 1
+Validity: 0.01
 (weight=0.111111111111111) * (score{features}=1) = 0.111111111111111
 (weight=0.111111111111111) * (score{genres}=0.0555555555555556) = 0.00617283950617284
 (weight=0.111111111111111) * (score{lemmas}=1) = 0.111111111111111
@@ -46,6 +49,6 @@ Validity: 1
 (weight=0.0740740740740741) * (score{split}=0.01) = 0.000740740740740741
 (weight=0.111111111111111) * (score{tags}=0.882352941176471) = 0.0980392156862745
 (weight=0.111111111111111) * (score{udeprels}=0.837837837837838) = 0.0930930930930931
-(TOTAL score=0.434705104649831) * (availability=1) * (validity=1) = 0.434705104649831
-STARS = 2
-UD_Hittite-HitTB	0.434705104649831	2
+(TOTAL score=0.434705104649831) * (availability=1) * (validity=0.01) = 0.00434705104649831
+STARS = 0
+UD_Hittite-HitTB	0.00434705104649831	0
